@@ -14,15 +14,15 @@ x install plann
 
 ## Code insight
 
-Total: **7,019** lines of code across **43** files in the top 5 languages.
+Total: **7,187** lines of code across **43** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 6,839 | 527 | 1,030 | 25 |
+| Python | 7,007 | 538 | 1,064 | 25 |
 | Toml | 102 | 20 | 17 | 2 |
 | Makefile | 64 | 15 | 14 | 2 |
 | ReStructuredText | 14 | 0 | 6 | 1 |
-| Markdown | 0 | 1,563 | 797 | 13 |
+| Markdown | 0 | 1,565 | 797 | 13 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **7,019** lines of code across **43** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.3.0` (2026-10-23)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **7,019** lines of code across **43** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 40 · **Open PRs**: 2 · **Closed issues**: 29 · **Open issues**: 31 · **Commits**: 539
+- **Releases**: 2 · **Merged PRs**: 41 · **Open PRs**: 1 · **Closed issues**: 29 · **Open issues**: 31 · **Commits**: 542
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for plann lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:34:13Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:05:50Z._
